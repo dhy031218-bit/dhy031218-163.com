@@ -1,0 +1,16 @@
+body {
+    background:#220580;
+}
+
+h1 {
+    color: blue;
+    text-shadow: 1px 1px #ffffff;
+}
+
+.about {
+    color:#ffffff;
+}
+
+.music {
+    color:aqua;
+}
